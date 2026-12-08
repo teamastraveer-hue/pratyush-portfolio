@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Expertise from './components/Expertise';
+import Achievements from './components/Achievements';
 import Portfolio from './components/Portfolio';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -58,6 +59,7 @@ export default function App() {
           <Hero />
           <About />
           <Expertise />
+          <Achievements />
           <Portfolio />
           <Contact />
         </main>

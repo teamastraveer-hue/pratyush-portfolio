@@ -179,3 +179,24 @@ export const SOFTWARE_EXPERTISE: ExpertiseItem[] = [
     accentText: 'text-[#9999FF]',
   },
 ];
+
+export interface AchievementItem {
+  id: string;
+  title: string;
+  organization: string;
+  date: string;
+  description: string;
+  imageUrl: string;
+}
+
+export const ACHIEVEMENTS: AchievementItem[] = [
+  {
+    id: 'be10x-ai-tools-claude-workshop',
+    title: 'AI Tools & Claude Workshop',
+    organization: 'be10x',
+    date: '6 December 2026',
+    description:
+      'Successfully completed the AI Tools & Claude Workshop, exploring practical applications of AI tools and Claude to improve creative and technical productivity.',
+    imageUrl: '/assets/aistudio/b10x-certificate_d1f22123.png',
+  },
+];
